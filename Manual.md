@@ -1,5 +1,9 @@
 ## Edit Table
 * Edit
+    * Title
+        1. Click content to edit
+        1. blur content to complete
+            * click "Done" of virtual keyboard on iOS
     * Competitor
         * Avatar
             1. Click avatar
