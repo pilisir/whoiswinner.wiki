@@ -1,5 +1,5 @@
 ## Usage
-Please click [here](manual)
+Please click [here](Manual)
 
 ## Feature
 * RWD
