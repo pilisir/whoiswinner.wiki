@@ -1,1 +1,2 @@
-Welcome to the whoiswinner wiki!
+* [中文](說明)
+* [English](Document)
