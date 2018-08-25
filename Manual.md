@@ -42,6 +42,10 @@
     1. App would compute the Winner
     1. Winner of Competitor with a crown
     1. Winner could be more than one
+* Note
+    1. Find content at bottom of table
+    1. Click content to edit
+    1. If you don't mind, keep original info for promoting this service.
 ## Publish
 * Preview
     1. Click Preview in navbar
